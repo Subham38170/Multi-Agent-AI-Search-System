@@ -23,9 +23,11 @@ The project is designed with a **modular multi-agent architecture**, making it e
 # 📸 Application Preview
 
 <p align="center">
-  <img src="images/demo.png" width="95%">
+  <img src="demo1.png" width="95%">
 </p>
-
+<p align="center">
+  <img src="demo2.png" width="95%">
+</p>
 ---
 
 # ✨ Features
@@ -138,6 +140,7 @@ Future versions will also include:
 
 # 📂 Project Structure
 
+<<<<<<< HEAD
 ```
 multi-agent-ai-research-system/
 │
@@ -157,6 +160,32 @@ multi-agent-ai-research-system/
 ├── pyproject.toml
 ├── README.md
 └── .env
+=======
+```text
+multi-agent-ai-research-system/
+│
+├── sample_agent/
+│   ├── __init__.py                 # Package initializer
+│   ├── main.py                     # Streamlit application entry point
+│   ├── agents.py                   # Builds Search, Reader, Writer & Critic agents
+│   ├── pipeline.py                 # Multi-agent research workflow
+│   ├── tools.py                    # Search, scraping & external tool integrations
+│   └── utils.py                    # PDF, Word export & helper utilities
+│
+├── images/
+│   ├── demo.png                    # Application demo
+│   ├── home.png                    # Home page screenshot
+│   ├── report.png                  # Generated report screenshot
+│   └── critic.png                  # Critic feedback screenshot
+│
+├── .env                            # API keys (not committed)
+├── .gitignore
+├── LICENSE
+├── pyproject.toml                  # Project dependencies & metadata
+├── uv.lock                         # Dependency lock file
+├── README.md
+└── multi_agent_ai_research.png     # Repository banner image
+>>>>>>> bbb8992 (Updated Readme.MD)
 ```
 
 ---
@@ -197,31 +226,7 @@ streamlit run app.py
 
 ---
 
-# 📸 Screenshots
 
-## Home Page
-
-<p align="center">
-<img src="images/home.png" width="90%">
-</p>
-
----
-
-## Generated Report
-
-<p align="center">
-<img src="images/report.png" width="90%">
-</p>
-
----
-
-## Critic Feedback
-
-<p align="center">
-<img src="images/critic.png" width="90%">
-</p>
-
----
 
 # 🎯 Key Highlights
 
