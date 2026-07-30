@@ -1,0 +1,176 @@
+researchmind/
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── README.md
+├── pyproject.toml
+├── requirements.txt
+├── Makefile
+│
+├── data/
+│   ├── chroma/
+│   ├── reports/
+│   ├── cache/
+│   ├── uploads/
+│   ├── images/
+│   └── temp/
+│
+├── src/
+│   └── researchmind/
+│
+│       ├── api/
+│       │   ├── main.py
+│       │   ├── dependencies.py
+│       │   ├── middleware.py
+│       │   └── routes/
+│       │       ├── research.py
+│       │       ├── reports.py
+│       │       ├── upload.py
+│       │       └── health.py
+│       │
+│       ├── workflow/
+│       │   ├── graph.py
+│       │   ├── state.py
+│       │   ├── router.py
+│       │   ├── orchestrator.py
+│       │   └── nodes.py
+│       │
+│       ├── agents/
+│       │
+│       │   ├── base.py
+│       │   │
+│       │   ├── planner.py
+│       │   ├── query_expander.py
+│       │   ├── search_coordinator.py
+│       │   ├── document_processor.py
+│       │   ├── rag_builder.py
+│       │   ├── report_writer.py
+│       │   ├── reviewer.py
+│       │   ├── exporter.py
+│       │   ├── citation.py
+│       │   └── image.py
+│       │
+│       ├── llms/
+│       │
+│       │   ├── base.py
+│       │   ├── config.py
+│       │   ├── registry.py
+│       │   ├── factory.py
+│       │   │
+│       │   └── providers/
+│       │       ├── groq.py
+│       │       ├── openai.py
+│       │       ├── huggingface.py
+│       │       ├── gemini.py
+│       │       └── ollama.py
+│       │
+│       ├── prompts/
+│       │
+│       │   ├── planner/
+│       │   ├── search/
+│       │   ├── writer/
+│       │   ├── reviewer/
+│       │   ├── citation/
+│       │   └── image/
+│       │
+│       ├── tools/
+│       │
+│       │   ├── search/
+│       │   │   ├── tavily.py
+│       │   │   ├── wikipedia.py
+│       │   │   ├── duckduckgo.py
+│       │   │   ├── arxiv.py
+│       │   │   ├── openalex.py
+│       │   │   └── github.py
+│       │   │
+│       │   ├── rag/
+│       │   │   ├── retriever.py
+│       │   │   ├── embeddings.py
+│       │   │   └── vectorstore.py
+│       │   │
+│       │   ├── report/
+│       │   │   ├── citation.py
+│       │   │   ├── exporter.py
+│       │   │   └── markdown.py
+│       │   │
+│       │   └── images/
+│       │       ├── wikimedia.py
+│       │       └── image_search.py
+│       │
+│       ├── processing/
+│       │
+│       │   ├── parsers/
+│       │   │   ├── pdf.py
+│       │   │   ├── html.py
+│       │   │   ├── markdown.py
+│       │   │   └── docx.py
+│       │   │
+│       │   ├── extractors/
+│       │   │   ├── text.py
+│       │   │   ├── tables.py
+│       │   │   ├── images.py
+│       │   │   └── metadata.py
+│       │   │
+│       │   └── cleaners/
+│       │       ├── duplicate.py
+│       │       ├── html.py
+│       │       └── normalize.py
+│       │
+│       ├── storage/
+│       │
+│       │   ├── vector_store.py
+│       │   ├── database.py
+│       │   ├── repositories.py
+│       │   └── cache.py
+│       │
+│       ├── templates/
+│       │   ├── pdf/
+│       │   ├── report/
+│       │   └── ppt/
+│       │
+│       ├── config/
+│       │   ├── settings.py
+│       │   ├── logging.py
+│       │   ├── constants.py
+│       │   └── paths.py
+│       │
+│       ├── exceptions/
+│       │   ├── llm.py
+│       │   ├── search.py
+│       │   ├── rag.py
+│       │   ├── workflow.py
+│       │   └── export.py
+│       │
+│       ├── monitoring/
+│       │   ├── logger.py
+│       │   ├── metrics.py
+│       │   ├── tracing.py
+│       │   └── telemetry.py
+│       │
+│       ├── utils/
+│       │   ├── retry.py
+│       │   ├── timer.py
+│       │   ├── hashing.py
+│       │   ├── validators.py
+│       │   ├── file_utils.py
+│       │   └── json_utils.py
+│       │
+│       └── schemas/
+│           ├── request.py
+│           ├── response.py
+│           ├── state.py
+│           └── report.py
+│
+├── frontend/
+│   ├── app.py
+│   ├── pages/
+│   ├── components/
+│   └── assets/
+│
+└── tests/
+    ├── agents/
+    ├── tools/
+    ├── workflow/
+    ├── api/
+    └── integration/

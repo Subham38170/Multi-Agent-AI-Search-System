@@ -1,4 +1,4 @@
-from agents import build_reader_agent,build_search_agent,writer_chain,critic_chain
+from sample_agent.agents import build_reader_agent,build_search_agent,writer_chain,critic_chain
 from rich import print
 
 

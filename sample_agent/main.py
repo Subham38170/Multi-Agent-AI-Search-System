@@ -1,12 +1,12 @@
 import streamlit as st
-from agents import (
+from sample_agent.agents import (
     build_reader_agent,
     build_search_agent,
     writer_chain,
     critic_chain
 )
 import time
-from utils import save_pdf,save_word
+from sample_agent.utils import save_pdf,save_word
 
 
 
